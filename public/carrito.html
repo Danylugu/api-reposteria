@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mi Carrito | Lugu's Bakery</title>
+  <link rel="icon" type="img/x-icon" href="img/iconref.png">
+  <link rel="stylesheet" href="estilo.css">
+
+  <style>
+    body {
+      background: #ffeaf5;
+      font-family: "Poppins", sans-serif;
+      color: #6b004c;
+      padding-bottom: 50px;
+    }
+
+    .carrito-container {
+      max-width: 900px;
+      background: #fff;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      border: 3px solid #ffbfe3;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 45px;
+      margin-bottom: 10px;
+      color: #c2005c;
+    }
+
+    .subtitulo {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 25px;
+      color: #7a0055;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th {
+      background: #ffc8e7;
+      padding: 12px;
+      font-size: 17px;
+    }
+
+    td {
+      padding: 12px;
+      border-bottom: 1px solid #f1c1da;
+      text-align: center;
+    }
+
+    td img {
+      width: 80px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .btn-mas, .btn-menos {
+      padding: 5px 10px;
+      background: #ff93ca;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      color: white;
+      font-weight: bold;
+    }
+
+    .btn-eliminar {
+      padding: 8px 12px;
+      background: #e03670;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .total-box {
+      text-align: right;
+      margin-top: 25px;
+      font-size: 24px;
+      font-weight: 800;
+      color: #c2005c;
+    }
+
+    .btn-pagar {
+      width: 100%;
+      padding: 15px;
+      background: #c2005c;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      margin-top: 20px;
+      font-size: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn-pagar:hover {
+      background: #85003f;
+    }
+
+    .volver {
+      text-decoration: none;
+      color: #c2005c;
+      font-weight: 700;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+  </style>
+
+</head>
+<body>
+
+<header>
+  <div class="logo">Lugu's Bakery</div>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="pasteles.html">Pasteles</a>
+    <a href="cakepops.html">Cakepops</a>
+    <a href="cupcakes.html">Cupcakes</a>
+    <a href="galletas.html">Galletas</a>
+
+    <div id="carrito-btn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+      <img src="img/carrito.png" width="30">
+      <span id="carrito-count">0</span>
+    </div>
+  </nav>
+</header>
+
+<div class="carrito-container">
+
+  <!-- ENLACE AUTOMÁTICO -->
+  <a id="link-volver" class="volver">← Seguir comprando</a>
+
+  <h1>Mi Carrito</h1>
+  <p class="subtitulo">Revisa tus productos antes de completar tu pedido.</p>
+
+  <table id="tablaCarrito">
+    <thead>
+      <tr>
+        <th>Producto</th>
+        <th>Nombre</th>
+        <th>Precio</th>
+        <th>Cant.</th>
+        <th>Total</th>
+        <th>Eliminar</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <p class="total-box">Total: <span id="totalFinal">$0.00</span></p>
+
+  <button id="btn-pagar" class="btn-pagar">Pagar ahora</button>
+
+</div>
+
+<script>
+  const volverLink = document.getElementById("link-volver");
+  const ultimaPag = localStorage.getItem("ultimaPagina");
+  volverLink.href = ultimaPag ? ultimaPag : "index.html";
+</script>
+
+<script src="js/carrito.js"></script>
+<script>
+  if (typeof cargarCarritoEnTabla === "function") {
+    cargarCarritoEnTabla();
+  }
+</script>
+
+</body>
+</html>

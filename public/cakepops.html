@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cakepops | Lugu's Bakery</title>
+  <link rel="icon" type="img/x-icon" href="img/iconref.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-category="cakepops">
+
+<header>
+    <div class="logo">Lugu's Bakery</div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pasteles.html">Pasteles</a>
+        <a class="activo" href="cakepops.html">Cakepops</a>
+        <a href="cupcakes.html">Cupcakes</a>
+        <a href="galletas.html">Galletas</a>
+
+        <!-- BOTÓN DEL CARRITO -->
+        <div id="carrito-btn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+            <img src="img/carrito.png" width="30">
+            <span id="carrito-count">0</span>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+  <section class="pasteles-section">
+    <div class="pasteles-content">
+      <h2>Cakepops</h2>
+      <p>
+        Dulces, pequeños y perfectos para cualquier evento.
+        Nuestros cakepops están decorados a mano y hechos con pastel fresco.
+      </p>
+      <a href="#catalogo" class="btn-catalogo">Ver catálogo</a>
+    </div>
+  </section>
+
+  <!-- DESCRIPCIÓN / HISTORIA -->
+  <section class="historia-pasteles">
+    <h2>Más sobre nuestros cakepops</h2>
+    <p>
+      Cada cakepop se elabora con trozos de pastel fresco mezclado con betún para
+      formar una textura suave y deliciosa. Dany, su creadora, decoró los primeros
+      cakepops de Lugus a mano y hasta hoy continúa supervisando cada diseño.
+    </p>
+  </section>
+
+  <!-- CATÁLOGO DESTACADO -->
+  <section class="productos">
+    <h2>Catálogo destacado</h2>
+    <p class="sub">Los cakepops más vendidos y decorados con detalle artesanal.</p>
+
+    <div class="grid-productos">
+
+      <!-- Cakepop 1 -->
+      <div class="producto"
+           data-id="201"
+           data-name="Cakepop de Chocolate"
+           data-price="35"
+           data-image="img/cakepop1.jpg">
+        <img src="img/cakepop1.jpg">
+        <h3>Cakepop de Chocolate</h3>
+        <p class="descripcion">Cobertura crujiente con centro de pastel húmedo de cacao.</p>
+        <p class="precio">$35.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cakepop 2 -->
+      <div class="producto"
+           data-id="202"
+           data-name="Cakepop Rosa"
+           data-price="38"
+           data-image="img/cakepop2.jpg">
+        <img src="img/cakepop2.jpg">
+        <h3>Cakepop Rosa</h3>
+        <p class="descripcion">Decorado con perlitas y cobertura sabor vainilla.</p>
+        <p class="precio">$38.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cakepop 3 -->
+      <div class="producto"
+           data-id="203"
+           data-name="Cakepop Arcoíris"
+           data-price="40"
+           data-image="img/cakepop3.jpg">
+        <img src="img/cakepop3.jpg">
+        <h3>Cakepop Arcoíris</h3>
+        <p class="descripcion">Cubierto de sprinkles de colores y sabor dulce cremoso.</p>
+        <p class="precio">$40.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cakepop 4 -->
+      <div class="producto"
+           data-id="204"
+           data-name="Cakepop Gourmet"
+           data-price="45"
+           data-image="img/cakepop4.jpg">
+        <img src="img/cakepop4.jpg">
+        <h3>Cakepop Gourmet</h3>
+        <p class="descripcion">Decoración artística con chocolate premium.</p>
+        <p class="precio">$45.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DINÁMICO -->
+  <section id="catalogo" class="productos">
+    <h2>Más Cakepops</h2>
+    <p class="sub">Explora más sabores y diseños.</p>
+
+    <div id="listaProductos" class="grid-productos"></div>
+  </section>
+
+</main>
+
+<!-- SCRIPT DEL CARRITO -->
+<script src="js/carrito.js"></script>
+<script>
+  localStorage.setItem("ultimaPagina", window.location.pathname);
+</script>
+
+</body>
+</html>

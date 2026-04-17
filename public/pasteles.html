@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pasteles | Lugu's Bakery</title>
+  <link rel="icon" type="img/x-icon" href="img/iconref.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-category="pastel">
+
+<header>
+    <div class="logo">Lugu's Bakery</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a class="activo" href="pasteles.html">Pasteles</a>
+        <a href="cakepops.html">Cakepops</a>
+        <a href="cupcakes.html">Cupcakes</a>
+        <a href="galletas.html">Galletas</a>
+
+        <!-- BOTÓN DEL CARRITO -->
+        <div id="carrito-btn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+            <img src="img/carrito.png" width="30">
+            <span id="carrito-count">0</span>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+  <section class="pasteles-section">
+    <div class="pasteles-content">
+      <h2>Pasteles</h2>
+      <p>Delicadas capas, rellenos cremosos y decoraciones hechas a mano. 
+         Perfectos para cumpleaños, bodas y celebraciones.
+      </p>
+      <a href="#catalogo" class="btn-catalogo">Ver catálogo</a>
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE HISTORIA -->
+  <section class="historia-pasteles">
+    <h2>Más sobre nuestros pasteles</h2>
+    <p>
+      En <strong>Lugu’s Bakery</strong> cada pastel es una obra artesanal hecha con dedicación y cariño.
+      Nuestra fundadora, <strong>Dany</strong>, ha perfeccionado durante años sus recetas, creando pasteles
+      suaves, equilibrados y decorados con técnicas modernas y elegantes.
+    </p>
+    <p>
+      Usamos ingredientes frescos, rellenos cremosos preparados al momento y decoraciones totalmente
+      hechas a mano, cuidando cada detalle para que tu celebración sea realmente especial.
+    </p>
+  </section>
+
+  <!-- CATÁLOGO FIJO -->
+  <section class="productos">
+    <h2>Catálogo destacado</h2>
+    <p class="sub">Descubre los pasteles más pedidos de Pastelería Lugu's.</p>
+
+    <div class="grid-productos">
+
+      <!-- Pastel 1 -->
+      <div class="producto" 
+           data-id="101" 
+           data-name="Pastel de Chocolate Supremo" 
+           data-price="420" 
+           data-image="img/pastel1.jpg">
+        <img src="img/pastel1.jpg">
+        <h3>Pastel de Chocolate Supremo</h3>
+        <p class="descripcion">Bizcocho húmedo con ganache premium y doble relleno.</p>
+        <p class="precio">$420.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Pastel 2 -->
+      <div class="producto"
+           data-id="102"
+           data-name="Fresas con Crema"
+           data-price="380"
+           data-image="img/pastel2.jpg">
+        <img src="img/pastel2.jpg">
+        <h3>Fresas con Crema</h3>
+        <p class="descripcion">Crema batida casera y fresas naturales de temporada.</p>
+        <p class="precio">$380.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Pastel 3 -->
+      <div class="producto"
+           data-id="103"
+           data-name="Red Velvet"
+           data-price="450"
+           data-image="img/pastel3.jpg">
+        <img src="img/pastel3.jpg">
+        <h3>Red Velvet</h3>
+        <p class="descripcion">Bizcocho aterciopelado con betún de queso crema.</p>
+        <p class="precio">$450.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Pastel 4 -->
+      <div class="producto"
+           data-id="104"
+           data-name="Vainilla Clásica"
+           data-price="350"
+           data-image="img/pastel4.jpg">
+        <img src="img/pastel4.jpg">
+        <h3>Vainilla Clásica</h3>
+        <p class="descripcion">Pastel tradicional y esponjoso con extracto natural.</p>
+        <p class="precio">$350.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DINÁMICO -->
+  <section id="catalogo" class="productos">
+    <h2>Nuestros Pasteles</h2>
+    <p class="sub">Elige tu favorito y agrégalo al carrito.</p>
+
+    <div id="listaProductos" class="grid-productos"></div>
+  </section>
+
+</main>
+
+<!-- ARCHIVO DEL CARRITO -->
+<script src="js/carrito.js"></script>
+<script>
+  localStorage.setItem("ultimaPagina", window.location.pathname);
+</script>
+
+</body>
+</html>

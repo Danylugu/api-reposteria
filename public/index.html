@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lugu's Bakery | Repostería</title>
+    <link rel="icon" type="img/x-icon" href="img/iconref.png">
+    <link rel="stylesheet" href="estilo.css">
+
+
+</head>
+<body>
+
+<header>
+    <h1 class="logo">Lugu's Bakery</h1>
+    <nav>
+        <a href="pasteles.html">Pasteles</a>
+        <a href="cakepops.html">Cakepops</a>
+        <a href="cupcakes.html">Cupcakes</a>
+        <a href="galletas.html">Galletas</a>
+
+        <!-- CARRITO -->
+        <button id="carrito-btn" class="carrito-btn">
+            🛒 <span id="carrito-count">0</span>
+        </button>
+    </nav>
+</header>
+
+<!-- MODAL CARRITO -->
+<div id="carritoModal" class="modal">
+  <div class="modal-contenido">
+    <span id="cerrarCarrito" class="cerrar">&times;</span>
+    <h2><img src="img/carrito.png" width="35"> Tu carrito</h2>
+
+    <div id="listaCarrito"></div>
+
+    <h3>Total: <span id="totalCarrito">$0.00</span></h3>
+
+    <button class="btn-pagar">Proceder al pago</button>
+  </div>
+</div>
+
+<!-- 🚨 TU CARRUSEL ESTÁ COMPLETO AQUÍ 🚨 -->
+<div class="carousel">
+    <button class="carousel-btn" id="btn-prev">‹</button>
+    <button class="carousel-btn" id="btn-next">›</button>
+
+    <div class="carousel-track" id="carouselTrack">
+        <div class="slide"><img src="img/postre1.jpg" alt="Imagen 1"></div>
+        <div class="slide"><img src="img/postre2.jpg" alt="Imagen 2"></div>
+        <div class="slide"><img src="img/postre3.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/postre4.jpg" alt="Imagen 4"></div>
+        <div class="slide"><img src="img/postre5.jpg" alt="Imagen 5"></div>
+        <div class="slide"><img src="img/postre6.jpg" alt="Imagen 6"></div>
+    </div>
+
+    <div class="carousel-indicators" id="carouselIndicators"></div>
+</div>
+
+<section class="quienes">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+        En <strong>Pastelería Lugus</strong> creemos que cada postre cuenta una historia. 
+        Somos un pequeño equipo que disfruta crear sabores únicos, combinando técnicas 
+        artesanales con ingredientes frescos y de calidad.
+    </p>
+
+    <p>
+        Nos inspira la idea de que un pastel, una galleta o un cupcake puede convertir 
+        un momento común en algo especial. Por eso cuidamos cada detalle: desde la mezcla 
+        hasta la decoración final.
+    </p>
+
+    <p>
+        Nuestro propósito es simple: hacer que cada cliente encuentre en nosotros un lugar 
+        donde el sabor, la dedicación y el cariño siempre están presentes.
+    </p>
+</section>
+
+<section class="historia">
+    <h2>Nuestra historia</h2>
+    <p>
+        Pastelería Lugus nació de la pasión por hornear en casa. Comenzamos preparando 
+        postres para amigos y familia, sin imaginar que ese pasatiempo se convertiría 
+        en un proyecto lleno de sueños.
+    </p>
+
+    <p>
+        Con el tiempo, cada pedido nos motivó a aprender más, mejorar nuestras técnicas 
+        y experimentar con nuevos sabores. Gracias al apoyo de nuestra comunidad, 
+        ese pequeño hobby empezó a crecer.
+    </p>
+
+    <p>
+        Hoy continuamos trabajando con la misma esencia que nos vio empezar: 
+        recetas hechas con amor, tradición y un toque creativo en cada detalle.
+    </p>
+</section>
+
+
+<section class="productos">
+    <h2>Nuestros productos</h2>
+
+    <div class="grid-productos">
+        <a class="producto-card" href="pasteles.html">
+            <img src="img/pastelindex.jpg">
+            <h3>Pasteles</h3>
+        </a>
+
+        <a class="producto-card" href="cakepops.html">
+            <img src="img/cakepopsindex.jpg">
+            <h3>Cakepops</h3>
+        </a>
+
+        <a class="producto-card" href="cupcakes.html">
+            <img src="img/cupcakesindex.jpg">
+            <h3>Cupcakes</h3>
+        </a>
+
+        <a class="producto-card" href="galletas.html">
+            <img src="img/galletasindex.jpg">
+            <h3>Galletas</h3>
+        </a>
+    </div>
+</section>
+
+<!-- RUTAS DE JS CORRECTAS -->
+<script src="js/script.js"></script>
+<script src="js/carrito.js"></script>
+
+</body>
+</html>

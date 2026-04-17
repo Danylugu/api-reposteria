@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cupcakes | Lugu's Bakery</title>
+  <link rel="icon" type="img/x-icon" href="img/iconref.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-category="cupcakes">
+
+<header>
+    <div class="logo">Lugu's Bakery</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pasteles.html">Pasteles</a>
+        <a href="cakepops.html">Cakepops</a>
+        <a class="activo" href="cupcakes.html">Cupcakes</a>
+        <a href="galletas.html">Galletas</a>
+
+        <!-- BOTÓN DEL CARRITO IGUAL QUE EN PASTELES -->
+        <div id="carrito-btn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+            <img src="img/carrito.png" width="30">
+            <span id="carrito-count">0</span>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+  <!-- PORTADA -->
+  <section class="pasteles-section">
+    <div class="pasteles-content">
+      <h2>Cupcakes</h2>
+      <p>
+        Suaves, esponjosos y decorados con un estilo único. Ideales para
+        regalar, compartir o disfrutar en cualquier momento.
+      </p>
+      <a href="#catalogo" class="btn-catalogo">Ver catálogo</a>
+    </div>
+  </section>
+
+  <!-- HISTORIA CUPCAKES -->
+  <section class="historia-pasteles">
+    <h2>Más sobre nuestros cupcakes</h2>
+    <p>
+      En <strong>Lugu’s Bakery</strong> cada cupcake se hornea diariamente,
+      utilizando ingredientes frescos, extractos naturales y betunes cremosos
+      hechos en casa.
+    </p>
+    <p>
+      Creamos diseños únicos y llenos de color, inspirados en la repostería
+      creativa y adaptados para tus celebraciones o antojos del día.
+    </p>
+  </section>
+
+  <!-- CATÁLOGO FIJO -->
+  <section class="productos">
+    <h2>Catálogo destacado</h2>
+    <p class="sub">Los cupcakes más pedidos por nuestros clientes.</p>
+
+    <div class="grid-productos">
+
+      <!-- Cupcake 1 -->
+      <div class="producto" 
+           data-id="301" 
+           data-name="Cupcake de Chocolate" 
+           data-price="45"
+           data-image="img/cupcake1.jpg">
+        <img src="img/cupcake1.jpg">
+        <h3>Cupcake de Chocolate</h3>
+        <p class="descripcion">Base de cacao intenso con betún cremoso.</p>
+        <p class="precio">$45.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cupcake 2 -->
+      <div class="producto" 
+           data-id="302" 
+           data-name="Cupcake de Fresa" 
+           data-price="48"
+           data-image="img/cupcake2.jpg">
+        <img src="img/cupcake2.jpg">
+        <h3>Cupcake de Fresa</h3>
+        <p class="descripcion">Pan suave con mezcla natural de fresa.</p>
+        <p class="precio">$48.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cupcake 3 -->
+      <div class="producto" 
+           data-id="303" 
+           data-name="Cupcake de Vainilla" 
+           data-price="42"
+           data-image="img/cupcake3.jpg">
+        <img src="img/cupcake3.jpg">
+        <h3>Cupcake de Vainilla</h3>
+        <p class="descripcion">Clásico con buttercream artesanal.</p>
+        <p class="precio">$42.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Cupcake 4 -->
+      <div class="producto" 
+           data-id="304" 
+           data-name="Cupcake Arcoíris" 
+           data-price="50"
+           data-image="img/cupcake4.jpg">
+        <img src="img/cupcake4.jpg">
+        <h3>Cupcake Arcoíris</h3>
+        <p class="descripcion">Pan marmoleado con colores brillantes.</p>
+        <p class="precio">$50.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DINÁMICO -->
+  <section id="catalogo" class="productos">
+    <h2>Más cupcakes</h2>
+    <p class="sub">Explora todos los sabores disponibles.</p>
+    <div id="listaProductos" class="grid-productos"></div>
+  </section>
+
+</main>
+
+<!-- ARCHIVO DEL CARRITO -->
+<script src="js/carrito.js"></script>
+<script>
+  localStorage.setItem("ultimaPagina", window.location.pathname);
+</script>
+
+</body>
+</html>

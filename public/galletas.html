@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galletas | Lugu's Bakery</title>
+  <link rel="icon" type="img/x-icon" href="img/iconref.png">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body data-category="galletas">
+
+<header>
+    <div class="logo">Lugu's Bakery</div>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="pasteles.html">Pasteles</a>
+        <a href="cakepops.html">Cakepops</a>
+        <a href="cupcakes.html">Cupcakes</a>
+        <a class="activo" href="galletas.html">Galletas</a>
+
+        <!-- BOTÓN DEL CARRITO -->
+        <div id="carrito-btn" style="cursor:pointer; display:flex; align-items:center; gap:6px;">
+            <img src="img/carrito.png" width="30">
+            <span id="carrito-count">0</span>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+  <!-- PORTADA -->
+  <section class="pasteles-section">
+    <div class="pasteles-content">
+        <h2>Galletas</h2>
+        <p>
+          Crujientes, suaves y decoradas con dedicación.  
+          Galletas artesanales para cualquier ocasión.
+        </p>
+        <a href="#catalogo" class="btn-catalogo">Ver catálogo</a>
+    </div>
+  </section>
+
+  <!-- HISTORIA -->
+  <section class="historia-pasteles">
+    <h2>Más sobre nuestras galletas</h2>
+    <p>
+      Desde las clásicas de chispas hasta diseños totalmente personalizados,
+      las galletas de Lugus se hornean diariamente usando mantequilla real,
+      vainilla natural y técnicas de repostería artesanal.
+    </p>
+  </section>
+
+  <!-- CATÁLOGO DESTACADO -->
+  <section class="productos">
+    <h2>Catálogo destacado</h2>
+    <p class="sub">Las galletas favoritas de nuestros clientes.</p>
+
+    <div class="grid-productos">
+
+      <!-- Galleta 1 -->
+      <div class="producto"
+           data-id="401"
+           data-name="Galleta de Chispas"
+           data-price="25"
+           data-image="img/galleta1.jpg">
+        <img src="img/galleta1.jpg" alt="Galleta de chispas">
+        <h3>Galleta de Chispas</h3>
+        <p class="descripcion">Crujiente por fuera y suave por dentro, con chispas de chocolate.</p>
+        <p class="precio">$25.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Galleta 2 -->
+      <div class="producto"
+           data-id="402"
+           data-name="Galleta de Chocolate"
+           data-price="30"
+           data-image="img/galleta2.jpg">
+        <img src="img/galleta2.jpg" alt="Galleta chocolate">
+        <h3>Galleta Decorada</h3>
+        <p class="descripcion">Decoraciones temáticas hechas a mano por Dany.</p>
+        <p class="precio">$30.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Galleta 3 -->
+      <div class="producto"
+           data-id="403"
+           data-name="Galleta de Vainilla"
+           data-price="22"
+           data-image="img/galleta3.jpg">
+        <img src="img/galleta3.jpg" alt="Galleta de vainilla">
+        <h3>Galleta de Vainilla</h3>
+        <p class="descripcion">Aromática, crujiente y con sabor natural a vainilla.</p>
+        <p class="precio">$22.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+      <!-- Galleta 4 -->
+      <div class="producto"
+           data-id="404"
+           data-name="Galleta Red Velvet"
+           data-price="32"
+           data-image="img/galleta4.jpg">
+        <img src="img/galleta4.jpg" alt="Galleta red velvet">
+        <h3>Galleta Red Velvet</h3>
+        <p class="descripcion">Color y sabor aterciopelado con chispas blancas.</p>
+        <p class="precio">$32.00 MXN</p>
+        <button class="btn-primary btn-agregar">Agregar al carrito</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DINÁMICO -->
+  <section id="catalogo" class="productos">
+    <h2>Más Galletas</h2>
+    <p class="sub">Explora más sabores y diseños.</p>
+
+    <div id="listaProductos" class="grid-productos"></div>
+  </section>
+
+</main>
+
+<!-- SCRIPT DEL CARRITO -->
+<script src="js/carrito.js"></script>
+<script>
+  localStorage.setItem("ultimaPagina", window.location.pathname);
+</script>
+
+</body>
+</html>
